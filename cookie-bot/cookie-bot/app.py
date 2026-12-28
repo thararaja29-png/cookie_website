@@ -54,7 +54,7 @@ def chat():
         return jsonify(reply=reply or "I'll check and confirm.")
     except Exception:
         app.logger.exception("Chat failed")
-        return jsonify(reply="Sorry, please try again in a while."), 502
+        return jsonify(reply="Sorry, I'm busy now. Try again in a minute or WhatsApp us at +91 8870336077."), 502
 
 
 if __name__ == "__main__":
